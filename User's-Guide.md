@@ -8,16 +8,16 @@ Our idea is RFID controlled monitor display. Tags will identify people, and caus
 5. Raspberry Pi 2 w/ case
 6. Router
 7. Wooden Mount
-••1. Two wood pieces
-•••1. 0.5x12x18
-...2. 0.5x1.5x27
-..2 13 wood screws
-...1. 4: 8 X 7/8" (for antenna wood mount)
-...2. 6: #2 Phillips drive (for velcro and clamps)
-...3. 3: 10 X 1-1/4 (for reader)
-..3. Two clamps
-..4. Three spacers
-..5. Two velcro fastener patches
+  1. Two wood pieces
+   1. 0.5x12x18
+   2. 0.5x1.5x27
+  2 13 wood screws
+   1. 4: 8 X 7/8" (for antenna wood mount)
+   2. 6: #2 Phillips drive (for velcro and clamps)
+   3. 3: 10 X 1-1/4 (for reader)
+  3. Two clamps
+  4. Three spacers
+  5. Two velcro fastener patches
 8. HDMI cable
 9. Power cables for Pi/Reader
 10. Ethernet cable for Pi/Reader
