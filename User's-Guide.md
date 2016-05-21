@@ -30,7 +30,13 @@ The system requires the following packages to run:
 * feh
 
 ## Setup
-To set up the system, ensure that the antenna is connected to the reader, and then connect the ethernet cables to your router. After this the Pi HDMI can be connected to the TV and the power cables for the Pi and reader can be connected as well. After all connections have been made, you are now ready to begin system operation!
+To set up the system, you must ensure that connections are made.
+* Connect the antenna to the reader
+* Connect the ethernet cables from the reader and Pi to your router
+* Connect the Pi HDMI to the TV 
+* Connect the power cables for the Pi and reader to a power strip
+
+After all connections have been made, you are now ready to begin system operation!
 ## Operation
 At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
 ## Troubleshooting
