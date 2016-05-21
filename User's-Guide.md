@@ -11,7 +11,7 @@ Our idea is RFID controlled monitor display. Tags will identify people, and caus
   1. Two wood pieces
     1. 0.5x12x18
     2. 0.5x1.5x27
-  2 13 wood screws
+  2. 13 wood screws
     1. 4: 8 X 7/8" (for antenna wood mount)
     2. 6: #2 Phillips drive (for velcro and clamps)
     3. 3: 10 X 1-1/4 (for reader)
