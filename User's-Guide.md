@@ -30,7 +30,7 @@ The system requires the following packages to run:
 * feh
 
 ## Setup
-To set up the system, you must ensure that connections are made.
+To set up the system, you must ensure that the proper connections are made:
 * Connect the antenna to the reader
 * Connect the ethernet cables from the reader and Pi to your router
 * Connect the Pi HDMI to the TV 
