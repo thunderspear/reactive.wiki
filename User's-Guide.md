@@ -4,8 +4,8 @@
 ## Operation
 ## Troubleshooting
 ## Code
-    
-import socket
+### rapid.py
+``import socket
 import thread
 
 DEFAULT_TIMEOUT = 10
