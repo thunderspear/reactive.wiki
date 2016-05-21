@@ -1,2 +1,2 @@
-Welcome to the reactive wiki!
-Checkout the [[Software|Software]]
+Welcome to the reactive wiki!  
+Check out the [[Software|Software]]
