@@ -6,6 +6,8 @@
 
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" width="328" height="718" />
 
+<img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" width="378" height="504" />
+
 1. TV
 2. TV stand
 3. Sirit Reader
