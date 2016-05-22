@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Shred%20master%20Torg.JPG?token=ASf7I53sntLUi2ocIY-zfv9S6LPbtmbNks5XSjh9wA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Shred%20master%20Torg.JPG?token=ASf7I53sntLUi2ocIY-zfv9S6LPbtmbNks5XSjh9wA%3D%3D" width="378" height="504" "A"/>
+<img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Shred%20master%20Torg.JPG?token=ASf7I53sntLUi2ocIY-zfv9S6LPbtmbNks5XSjh9wA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Shred%20master%20Torg.JPG?token=ASf7I53sntLUi2ocIY-zfv9S6LPbtmbNks5XSjh9wA%3D%3D" "A" width="378" height="504"/>
 
 Welcome to the reactive wiki!  
 ## Introduction
