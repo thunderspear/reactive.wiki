@@ -1,6 +1,6 @@
 ## System Components
 
-<img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D "Antenna off"" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D "Antenna off"" width="378" height="504" />
+<img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" width="378" height="504" />
 
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" width="318" height="773"/>
 
