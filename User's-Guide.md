@@ -1,21 +1,21 @@
 ## System Components
 Below are seen several images of the system. The parts are labeled to note which is which. Each number corresponds to the number in the list below.
 
-The antenna is attached to the mount by velcro.
-
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" width="378" height="504"/>
 
-The back of the mount uses the clamps to hold the cables steady for better cable management. This makes it easier to have tight, clean looking wires. The clamps are also used to mount the system to the TV stand
+The antenna is attached to the mount by velcro.
 
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" width="318" height="773"/>
 
-The front of the mount
+The back of the mount uses the clamps to hold the cables steady for better cable management. This makes it easier to have tight, clean looking wires. The clamps are also used to mount the system to the TV stand
 
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" width="328" height="718" />
 
-The antenna is also attached to the mount by velcro.
+The front of the mount
 
 <img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" width="378" height="504" />
+
+The antenna is also attached to the mount by velcro.
 
 1. TV
 2. TV stand
