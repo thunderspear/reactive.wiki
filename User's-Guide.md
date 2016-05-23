@@ -44,12 +44,13 @@ The system requires the following packages to run:
 * omxplayer
 * python
 * feh
+* wheezy
 
 ## Setup
 To set up the system, you must ensure that the proper connections are made:
-* Connect the antenna to the reader
-* Connect the ethernet cables from the reader and Pi to your router
-* Connect the Pi HDMI to the TV 
+* Connect the antenna to the reader with the coax cable.
+* Connect the Raspberry Pi and the Sirit reader to the router with ethernet cables
+* Connect the Pi to the TV with an HDMI cable
 * Connect the power cables for the Pi and reader to a power strip
 
 After all connections have been made, you are now ready to begin system operation!
