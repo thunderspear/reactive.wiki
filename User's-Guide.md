@@ -58,7 +58,7 @@ To set up the system, you must ensure that the proper connections are made:
 * Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
 * In the system configuration menu choose to expand the filesystem
 * Reboot pi
-* Once pi has rebooted, install OMXplayer
+* Install OMXplayer
 
     `sudo apt-get install omxplayer`
 * Install feh image viewer
