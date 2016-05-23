@@ -6,7 +6,8 @@
 * Once pi has rebooted, install OMXplayer
 `sudo apt-get install omxplayer`
 
-* Raspian
+
+##Other
 * Python
 * MongoDB
 
