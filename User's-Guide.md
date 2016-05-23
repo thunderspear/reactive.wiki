@@ -68,6 +68,9 @@ To set up the system, you must ensure that the proper connections are made:
 * Update and upgrade both OMXplayer and feh
 
     `sudo apt-get update`
+
+then
+
     `sudo apt-get upgrade`
 
 
