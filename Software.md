@@ -4,7 +4,7 @@
 * In the system configuration menu choose to expand the filesystem
 * Reboot pi
 * Once pi has rebooted, install OMXplayer
-``sudo apt-get install omxplayer''
+`sudo apt-get install omxplayer`
 
 * Raspian
 * Python
