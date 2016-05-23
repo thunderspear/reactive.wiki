@@ -1,4 +1,4 @@
-#Raspberry Configuration
+##Raspberry Configuration
 * Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
 
 * Raspian
