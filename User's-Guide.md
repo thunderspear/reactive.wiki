@@ -53,7 +53,7 @@ To set up the system, you must ensure that the proper connections are made:
 * Connect the Pi to the TV with an HDMI cable
 * Connect the power cables for the Pi and reader to a power strip
 
-##Raspberry Configuration
+##Raspberry Pi Configuration
 * Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
 * Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
 * In the system configuration menu choose to expand the filesystem
