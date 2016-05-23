@@ -60,16 +60,15 @@ To set up the system, you must ensure that the proper connections are made:
 * Reboot pi
 * Once pi has rebooted, install OMXplayer
 
-    sudo apt-get install omxplayer
-
+    `sudo apt-get install omxplayer`
 * Install feh image viewer
 
-    sudo apt-get feh
+    `sudo apt-get feh`
 
 * Update and upgrade both OMXplayer and feh
 
-    sudo apt-get update
-    sudo apt-get upgrade
+    `sudo apt-get update`
+    `sudo apt-get upgrade`
 
 
 ## Operation
