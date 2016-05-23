@@ -58,6 +58,7 @@ To set up the system, you must ensure that the proper connections are made:
 * Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
 * In the system configuration menu choose to expand the filesystem
 * Reboot pi
+* SSH into the pi (We used PuTTY)
 * Install OMXplayer
 
     `sudo apt-get install omxplayer`
@@ -70,6 +71,7 @@ To set up the system, you must ensure that the proper connections are made:
     `sudo apt-get update`
     `sudo apt-get upgrade`
 
+*WinSCP can be used to transfer files to the pi through an SSH session.
 
 ## Operation
 At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
