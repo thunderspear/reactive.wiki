@@ -5,6 +5,8 @@
 * Reboot pi
 * Once pi has rebooted, install OMXplayer
 `sudo apt-get install omxplayer`
+* install feh image viewer
+`sudo apt-get feh`
 
 
 ##Other
