@@ -53,7 +53,19 @@ To set up the system, you must ensure that the proper connections are made:
 * Connect the Pi to the TV with an HDMI cable
 * Connect the power cables for the Pi and reader to a power strip
 
-After all connections have been made, you are now ready to begin system operation!
+##Raspberry Configuration
+* Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
+* Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
+* In the system configuration menu choose to expand the filesystem
+* Reboot pi
+* Once pi has rebooted, install OMXplayer
+    `sudo apt-get install omxplayer`
+* Install feh image viewer
+    `sudo apt-get feh`
+* Update and upgrade both OMXplayer and feh
+    'sudo apt-get update'
+    'sudo apt-get upgrade'
+
 ## Operation
 At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
 ## Troubleshooting
