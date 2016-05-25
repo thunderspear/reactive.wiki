@@ -3,19 +3,19 @@ Below are seen several images of the system. The parts are labeled to note which
 
 <p align="center"><img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Antenna%20off%20Back.JPG?token=ASf7I33KGBkkoo8Ji18gnFQEgGH9-GnXks5XSiHXwA%3D%3D" width="378" height="504"/></p>
 
-The antenna is attached to the mount by velcro.
+The antenna is attached to the mount by Velcro.
 
-<img align='center' src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" width="318" height="773"/>
+<p align="center"><img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Back%20view.JPG?token=ASf7I92hBfCpDN6S_yQy6QDwbtxiXNyPks5XSitxwA%3D%3D" width="318" height="773"/></p>
 
 The back of the mount uses the clamps to hold the cables steady for better cable management. This makes it easier to have tight, clean looking wires. The clamps are also used to mount the system to the TV stand
 
-<img align='center' src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" width="328" height="718" />
+<p align="center"><img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/front.JPG?token=ASf7I5RR_ijeH81ma-U3DZy6zIQzO8iNks5XSjDnwA%3D%3D" width="328" height="718" /></p>
 
 The front of the mount
 
-<img align='center' src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" width="378" height="504" />
+<p align="center"><img src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" data-canonical-src="https://raw.githubusercontent.com/Torgeir-KK6ADH/reactive/master/docs/wiki_images/Pi%20off.JPG?token=ASf7I0SEQAFpaliEgbMd5QWl9ZcQcT1Gks5XSjFYwA%3D%3D" width="378" height="504" /></p>
 
-The antenna is also attached to the mount by velcro.
+The antenna is also attached to the mount by Velcro.
 
 1. TV
 2. TV stand
@@ -29,27 +29,26 @@ The antenna is also attached to the mount by velcro.
     2. 0.5x1.5x27
   2. 13 wood screws
     1. 4: 8 X 7/8" (for antenna wood mount)
-    2. 6: #2 Phillips drive (for velcro and clamps)
+    2. 6: #2 Phillips drive (for Velcro and clamps)
     3. 3: 10 X 1-1/4 (for reader)
   3. Two clamps
   4. Three spacers
-  5. Two velcro fastener patches
+  5. Two Velcro fastener patches
 8. HDMI cable
 9. Power cables for Pi/Reader
 10. Ethernet cable for Pi/Reader
-11. Cable from reader to antenna
+11. Coaxial N-female to TNC-male cable from reader to antenna
 
 ## Dependencies
-The system requires the following packages to run:  
+The system requires the following packages to run (available on Raspian Wheezy):  
 * omxplayer
 * python
 * feh
-* Raspian wheezy
 
 ## Setup
 To set up the system, you must ensure that the proper connections are made:
 * Connect the antenna to the reader with the coax cable.
-* Connect the Raspberry Pi and the Sirit reader to the router with ethernet cables
+* Connect the Raspberry Pi and the Sirit reader to the router with Ethernet cables
 * Connect the Pi to the TV with an HDMI cable
 * Connect the power cables for the Pi and reader to a power strip
 
@@ -98,7 +97,7 @@ If the Raspberry Pi does not display anything other than a black screen on HDMI,
             return repr(self.value)
 
     class ConnectionError(Exception):
-        """Raised when an error occurrs in the connectivity with the reader. 
+        """Raised when an error occurs in the connectivity with the reader. 
         """
         
         def __init__(self, value):
