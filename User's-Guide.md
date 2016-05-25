@@ -53,21 +53,21 @@ To set up the system, you must ensure that the proper connections are made:
 4 Connect the power cables for the Pi and reader to a power strip
 
 ##Raspberry Pi Configuration
-1 Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
-2 Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
-3 In the system configuration menu choose to expand the filesystem
-4 Reboot pi
-5 SSH into the pi (We used PuTTY)
-6 Update and upgrade the Raspberry Pi
+1 Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  
+2 Plug SD card with image file into the pi and then turn the pi on (plug in power cable)  
+3 In the system configuration menu choose to expand the filesystem  
+4 Reboot pi  
+5 SSH into the pi (We used PuTTY)  
+6 Update and upgrade the Raspberry Pi  
   
     `sudo apt-get update` then
     `sudo apt-get upgrade`
 
-7 Install OMXplayer
+7 Install OMXplayer  
 
     `sudo apt-get install omxplayer`
 
-8 Install feh image viewer
+8 Install feh image viewer  
 
     `sudo apt-get feh`
 
