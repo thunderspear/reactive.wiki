@@ -58,19 +58,8 @@ To set up the system, you must ensure that the proper connections are made:
 3 In the system configuration menu choose to expand the filesystem  
 4 Reboot pi  
 5 SSH into the pi (We used PuTTY)  
-6 Update and upgrade the Raspberry Pi  
-  
-    `sudo apt-get update` then
-    `sudo apt-get upgrade`
-
-7 Install OMXplayer  
-
-    `sudo apt-get install omxplayer`
-
-8 Install feh image viewer  
-
-    `sudo apt-get feh`
-
+6 Update and upgrade the Raspberry Pi using `sudo apt-get update` then `sudo apt-get upgrade`  
+7 Install OMXplayer and feh with `sudo apt-get install omxplayer feh`  
 
 Note: An SCP client (such as WinSCP or the scp command line tool) can be used to transfer files to the pi over SSH.
 
