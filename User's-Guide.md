@@ -42,36 +42,37 @@ The antenna is also attached to the mount by Velcro.
 ## Dependencies
 The system requires the following packages to run (available on Raspian Wheezy):  
 * omxplayer
-* python
+* python (using 2.7 for compatibility with the reader)
 * feh
 
 ## Setup
 To set up the system, you must ensure that the proper connections are made:
-* Connect the antenna to the reader with the coax cable.
-* Connect the Raspberry Pi and the Sirit reader to the router with Ethernet cables
-* Connect the Pi to the TV with an HDMI cable
-* Connect the power cables for the Pi and reader to a power strip
+1 Connect the antenna to the reader with the coax cable.
+2 Connect the Raspberry Pi and the Sirit reader to the router with Ethernet cables
+3 Connect the Pi to the TV with an HDMI cable
+4 Connect the power cables for the Pi and reader to a power strip
 
 ##Raspberry Pi Configuration
-* Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
-* Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
-* In the system configuration menu choose to expand the filesystem
-* Reboot pi
-* SSH into the pi (We used PuTTY)
-* Install OMXplayer
-
-    `sudo apt-get install omxplayer`
-
-* Install feh image viewer
-
-    `sudo apt-get feh`
-
-* Update and upgrade both OMXplayer and feh
+1 Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
+2 Plug SD card with image file into the pi and then turn the pi on (plug in power cable)
+3 In the system configuration menu choose to expand the filesystem
+4 Reboot pi
+5 SSH into the pi (We used PuTTY)
+6 Update and upgrade the Raspberry Pi
   
     `sudo apt-get update` then
     `sudo apt-get upgrade`
 
-* WinSCP can be used to transfer files to the pi through an SSH session.
+7 Install OMXplayer
+
+    `sudo apt-get install omxplayer`
+
+8 Install feh image viewer
+
+    `sudo apt-get feh`
+
+
+Note: An SCP client (such as WinSCP or the scp command line tool) can be used to transfer files to the pi over SSH.
 
 ## Operation
 At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
