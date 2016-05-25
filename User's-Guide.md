@@ -66,7 +66,9 @@ Note: An SCP client (such as WinSCP or the scp command line tool) can be used to
 ## Operation
 At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
 ## Troubleshooting
-If the Raspberry Pi does not display anything other than a black screen on HDMI, try rebooting. This usually occurs when the HDMI is plugged in after boot. The Pi defaults to the composite output. To fix this open `/boot/config.txt` in a text editor and uncomment `hdmi_force_hotplug=1`. 
+If the Raspberry Pi does not display anything other than a black screen on HDMI, try rebooting. This usually occurs when the HDMI is plugged in after boot. The Pi defaults to the composite output. To fix this open `/boot/config.txt` in a text editor and uncomment `hdmi_force_hotplug=1`.  
+
+Feh may have trouble controlling the X server from ssh sessions. Run `export DISPLAY=:0` or place that line in your `.bashrc`.
 ## Code
 ### rapid.py
 
