@@ -1,4 +1,4 @@
-[[/docs/wiki_images/Shred master Torg.JPG]]
+[["/docs/wiki_images/Shred master Torg.JPG"]]
 
 Welcome to the reactive wiki!  
 ## Introduction
