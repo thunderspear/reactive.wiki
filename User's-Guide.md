@@ -19,10 +19,10 @@ The antenna is also attached to the mount by Velcro.
 
 1. TV
 2. TV stand
-3. Sirit Reader
+3. Sirit 510 UHF Reader
 4. Samsys Antenna
 5. Raspberry Pi 2 w/ case
-6. Router
+6. Network Switch
 7. Wooden Mount
   1. Two wood pieces
     1. 0.5x12x18
@@ -47,29 +47,30 @@ The system requires the following packages to run (available on Raspian Wheezy):
 
 ## Setup
 To set up the system, you must ensure that the proper connections are made:
-1 Connect the antenna to the reader with the coax cable.
-2 Connect the Raspberry Pi and the Sirit reader to the router with Ethernet cables
-3 Connect the Pi to the TV with an HDMI cable
-4 Connect the power cables for the Pi and reader to a power strip
+1. Connect the antenna to the reader with the coax cable.
+2. Connect the Raspberry Pi and the Sirit reader to the router with Ethernet cables
+3. Connect the Pi to the TV with an HDMI cable
+4. Connect the power cables for the Pi and reader to a power strip
 
 ##Raspberry Pi Configuration
-1 Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  
-2 Plug SD card with image file into the pi and then turn the pi on (plug in power cable)  
-3 In the system configuration menu choose to expand the filesystem  
-4 Reboot pi  
-5 SSH into the pi (We used PuTTY)  
-6 Update and upgrade the Raspberry Pi using `sudo apt-get update` then `sudo apt-get upgrade`  
-7 Install OMXplayer and feh with `sudo apt-get install omxplayer feh`  
+1. Prepare the image file by following the instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/).  
+2. Plug SD card with image file into the pi and then turn the pi on (plug in power cable)  
+3. In the system configuration menu choose to expand the filesystem  
+4. Reboot pi  
+5. SSH into the pi (We used PuTTY)  
+6. Update and upgrade the Raspberry Pi using `sudo apt-get update` then `sudo apt-get upgrade`  
+7. Install OMXplayer and feh with `sudo apt-get install omxplayer feh`  
 
 Note: An SCP client (such as WinSCP or the scp command line tool) can be used to transfer files to the pi over SSH.
 
 ## Operation
-At the moment, tag reads are done by executing `python reactive.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. This file is then parsed and then the media is displayed over the Raspberry Pi video connection in close to real-time. 
+To start the system, execute `python reactive.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the launch directory that contains all of the arriving tag IDs. This file is then parsed and then the media is displayed over the Raspberry Pi video connection in close to real-time. 
 ## Troubleshooting
 If the Raspberry Pi does not display anything other than a black screen on HDMI, try rebooting. This usually occurs when the HDMI is plugged in after boot. The Pi defaults to the composite output. To fix this open `/boot/config.txt` in a text editor and uncomment `hdmi_force_hotplug=1`.  
 
-Feh may have trouble controlling the X server from ssh sessions. Run `export DISPLAY=:0` or place that line in your `.bashrc`.
+Feh may have trouble controlling the X server from ssh sessions. Run `export DISPLAY=:0` or place that line in your `.bashrc` so it runs on login.
 ## Code
+This version of the code uses video files of static images for basic ads since the system was designed to run videos initially. Rich, animated video ads can be displayed as well.
 ### rapid.py
 
     import socket
