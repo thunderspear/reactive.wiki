@@ -64,7 +64,7 @@ To set up the system, you must ensure that the proper connections are made:
 Note: An SCP client (such as WinSCP or the scp command line tool) can be used to transfer files to the pi over SSH.
 
 ## Operation
-At the moment, tag reads are done by executing `python test.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. You can check the file with `cat tag_list.log`. To make the associated media appear on the screen, run `python media.py`.
+At the moment, tag reads are done by executing `python reactive.py <reader-IP-address>` in the Raspberry Pi's ssh session. This creates a file called "tag_list.log" in the same directory that contains all of the arriving tag IDs. This file is then parsed and then the media is displayed over the Raspberry Pi video connection in close to real-time. 
 ## Troubleshooting
 If the Raspberry Pi does not display anything other than a black screen on HDMI, try rebooting. This usually occurs when the HDMI is plugged in after boot. The Pi defaults to the composite output. To fix this open `/boot/config.txt` in a text editor and uncomment `hdmi_force_hotplug=1`.  
 
@@ -327,7 +327,7 @@ Feh may have trouble controlling the X server from ssh sessions. Run `export DIS
                 pass
 
 ### reactive_f.py
-    #!/usr/bin/python -u
+        #!/usr/bin/python -u
 
     import sys
     import rapid
@@ -382,7 +382,7 @@ Feh may have trouble controlling the X server from ssh sessions. Run `export DIS
 
         # Register for event_type
         cmd.execute("reader.events.register", (id, event_type))
-        print "Registered for event_type on Ch. %s" % id
+        print "Registered for %s on Ch. %s" % (event_type, id)
 
         # start tag read in active mode
         cmd.set("setup.operating_mode", "active")
@@ -404,14 +404,26 @@ Feh may have trouble controlling the X server from ssh sessions. Run `export DIS
 
         # Unregister for event_type
         cmd.execute("reader.events.unregister", (id, event_type))
-        print "Unregistered for %s" % event_type
+        print "Unregistered for %s on Ch. %s" % (event_type, id)
 
         # Close the command connection and event channel
         cmd.close()
         print "Connection Closed"
-
-
-    #######################################################3
+    #######################################################
+    def register_tag_id():
+        pass
+    #######################################################
+    def trim_tag_id(line):
+        return str(line[8:len(line)-2:1])
+    #######################################################
+    def check_users(users, trim_id):
+        for j in range(0,len(users)):
+            if trim_id == users[j]["id"] and users[j]["played"] == False:
+                users[j]["played"] = True
+                print "Match user %s" % users[j]["name"]
+                play_media = users[j]["media"]
+                call(['omxplayer', play_media])
+    #######################################################
     def disp_user_media(users):
         """
         Parse tag_list. Search for tag-user matches and display their media.
@@ -424,14 +436,10 @@ Feh may have trouble controlling the X server from ssh sessions. Run `export DIS
                 if line == "":
                     eof = True
                 #strip "Tag ID:" field and \n char
-                trim_id = str(line[8:len(line)-2:1])
-                for j in range(0,len(users)):
-                    if trim_id == users[j]["id"]:
-                        print "Match user %s" % users[j]["name"]
-                        play_media = users[j]["media"]
-                        call(['omxplayer', play_media])
-                i += 1
+                trim_id = trim_tag_id(line)
+                check_users(users, trim_id)
 
+                i += 1
 
 ### reactive.py
     #!/usr/bin/python -u
@@ -441,30 +449,39 @@ Feh may have trouble controlling the X server from ssh sessions. Run `export DIS
 
     ################################################################################
     media = [
+        "../media/jim_ski.mp4",
+        "../media/shoe_alice.mp4",
+        "../media/lego_bob.mp4",
         "../media/cn.mp4",
         "../media/road.mp4",
         "../media/ski.mp4",
         "../media/trailer.mp4"]
     users = [
-        {"name":"bob", "id": "0x0000000000000000000030C5", "media": media[0]},
-        {"name":"alice", "id": "0x0000000000000000000030C8", "media": media[1]},
-        {"name":"jim", "id": "0x000000000000AB4D00000000", "media": media[2]}
+        {"name":"bob", "id": "0x303992AE4296FD4000003439",
+         "media": media[2], 'color': 'white','played': False,},
+        {"name":"alice", "id": "0x303992AE4296FD4000003438",
+         "media": media[1], 'color': 'red', 'played': False,},
+        {"name":"jim", "id": "0x303992AE4296FD400000343D",
+         "media": media[0], 'color': 'yellow', 'played': False,}
         ]
 
     ############################# Begin Program ####################################
-    reader_ip = '192.168.1.22'
+    READER_IP = '192.168.1.22'
+    EVENT_TYPE = "event.tag.report"
     # Handle command line argument for alternate ip address
     if len(sys.argv) > 1:
-        reader_ip = sys.argv[1]
-    print "Reader IP address is %s" % (reader_ip)
+        READER_IP = sys.argv[1]
+    print "Reader IP address is %s" % (READER_IP)
 
-    try:
-        reactive_f.read_tags(reader_ip, "event.tag.arrive")
-    except Exception, e:
-            print "Open failed: " + str(e)
+    while True:
+        try:
+            reactive_f.read_tags(READER_IP, EVENT_TYPE)
+        except Exception, e:
+                print "Open failed: " + str(e)
 
-    call(['cat','tag_list.log'])
+        call(['cat','tag_list.log'])
 
-    reactive_f.disp_user_media(users)
+        reactive_f.disp_user_media(users)
 
-        
+        for j in range(0,len(users)):
+            users[j]["played"] = False
