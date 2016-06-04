@@ -1,5 +1,3 @@
-[["/docs/wiki_images/Shred master Torg.JPG"]]
-
 Welcome to the reactive wiki!  
 ## Introduction
 Our idea is RFID controlled monitor display. Tags will identify people, and cause different displays for each. This idea will combine advertisements with databasing. Some possible uses for this system could be in museums, sports complexes, casinos, or malls. Based on a persons knowledge level, preferences, or shopping history, the display can cater its content to the customer in front of them.
