@@ -1,5 +1,5 @@
 Welcome to the reactive wiki!  
 ## Introduction
-Our idea is RFID controlled monitor display. Tags will identify people, and cause different displays for each. This idea will combine advertisements with databasing. Some possible uses for this system could be in museums, sports complexes, casinos, or malls. Based on a persons knowledge level, preferences, or shopping history, the display can cater its content to the customer in front of them.
+The RFID controlled digital sign tracks RFID tags on people to deliver personalized information. This system has applications in museums, sports complexes, casinos, malls, and more. The display delivers information to customers based on factors like saved preferences or shopping history. Examples of useful displays include customized maps/directories, ads, and statistics.
 
 Check out the [[Software|Software]] and [[User's Guide|User's Guide]]
