@@ -70,6 +70,8 @@ If the Raspberry Pi does not display anything other than a black screen on HDMI,
 
 Feh may have trouble controlling the X server from ssh sessions. Run `export DISPLAY=:0` or place that line in your `.bashrc` so it runs on login.
 ## Code
+DISCLAIMER: The code below is a required class deliverable, it should not be used! Please use the code in the repository.
+
 This version of the code uses video files of static images for basic ads since the system was designed to run videos initially. Rich, animated video ads can be displayed as well.
 ### rapid.py
 
